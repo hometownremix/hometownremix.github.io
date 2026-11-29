@@ -6,7 +6,7 @@
 //     W = win (any), L = regulation loss, OTL = overtime or shootout loss.
 // To update after a game: change null to the result string, then bump UPDATED.
 
-const UPDATED = "2026-11-28";
+const UPDATED = "2026-11-29";
 
 const IMG = id => `https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_auto/${id}.jpg`;
 
@@ -46,7 +46,7 @@ const TEAMS = [
     img: IMG("v1793718933/prd/tpmrctgdd1a12rh9pj3r"),
     blurb: "Storm gray with oak leaves and the Raleigh skyline.",
     games: [
-      ["2026-11-07","CHI",true,"W 9-2"],["2026-11-21","EDM",true,"W 7-4"],["2026-11-28","OTT",true,null],
+      ["2026-11-07","CHI",true,"W 9-2"],["2026-11-21","EDM",true,"W 7-4"],["2026-11-28","OTT",true,"W 3-2"],
       ["2026-12-05","TOR",true,null],["2026-12-26","PIT",true,null],["2027-01-02","NSH",true,null],
       ["2027-01-23","ANA",true,null],["2027-01-30","LAK",true,null],["2027-02-13","BUF",true,null],
       ["2027-02-27","TBL",true,null],["2027-03-13","NJD",true,null]]},
@@ -60,7 +60,7 @@ const TEAMS = [
     img: IMG("v1793718977/prd/n1ndhkrzo086yjhfmcjv"),
     blurb: "Mountain patterns and snowy silver accents.",
     games: [
-      ["2026-11-07","DET",true,"W 4-0"],["2026-11-27","MIN",false,"W 4-3 SO"],["2026-11-28","SJS",true,null],
+      ["2026-11-07","DET",true,"W 4-0"],["2026-11-27","MIN",false,"W 4-3 SO"],["2026-11-28","SJS",true,"W 6-3"],
       ["2026-12-12","WSH",true,null],["2027-01-08","SEA",true,null],["2027-02-22","VGK",true,null]]},
   { abbr: "CBJ", name: "Columbus Blue Jackets", color: "#6b6e70", planned: 13,
     note: "1 more date not announced yet.",
@@ -95,7 +95,7 @@ const TEAMS = [
     img: IMG("v1793719068/prd/m5zixlzvqlztuolj14sd"),
     blurb: "A coral sunrise palette, the NHL's first pink.",
     games: [
-      ["2026-11-02","DET",true,"L 3-5"],["2026-11-04","CHI",true,"W 5-3"],["2026-11-28","TBL",true,null],
+      ["2026-11-02","DET",true,"L 3-5"],["2026-11-04","CHI",true,"W 5-3"],["2026-11-28","TBL",true,"L 1-2"],
       ["2026-12-19","CGY",true,null],["2026-12-26","TBL",true,null],["2027-01-02","MTL",true,null],
       ["2027-01-16","VGK",true,null],["2027-02-13","DAL",true,null],["2027-03-06","TOR",true,null],
       ["2027-03-27","PHI",true,null]]},
@@ -134,7 +134,7 @@ const TEAMS = [
     img: IMG("v1793719172/prd/u9egtidecsrlqed1jd1y"),
     blurb: "Black and red with a standalone NJ crest.",
     games: [
-      ["2026-11-18","MTL",true,"L 2-3"],["2026-11-27","CGY",true,"W 5-3"],["2026-11-28","WPG",true,null],
+      ["2026-11-18","MTL",true,"L 2-3"],["2026-11-27","CGY",true,"W 5-3"],["2026-11-28","WPG",true,"W 2-1"],
       ["2026-12-15","NYR",true,null],["2026-12-17","TOR",true,null],["2027-01-16","NYI",true,null],
       ["2027-01-19","DAL",true,null],["2027-02-23","CAR",true,null],["2027-03-23","PHI",true,null],
       ["2027-03-29","CAR",true,null]]},
@@ -170,7 +170,7 @@ const TEAMS = [
     img: IMG("v1793719291/prd/agmwerswybeair5qxwae"),
     blurb: "1960s pop art, Pittsburgh style.",
     games: [
-      ["2026-11-03","VGK",true,"L 2-3"],["2026-11-28","TOR",true,null],["2026-12-06","SJS",true,null],
+      ["2026-11-03","VGK",true,"L 2-3"],["2026-11-28","TOR",true,"W 3-2 OT"],["2026-12-06","SJS",true,null],
       ["2026-12-18","SEA",true,null],["2027-01-21","ANA",true,null],["2027-02-02","TBL",true,null],
       ["2027-03-09","OTT",true,null],["2027-03-25","NJD",true,null],["2027-03-30","PHI",false,null],
       ["2027-04-01","NYI",true,null]]},
@@ -185,7 +185,7 @@ const TEAMS = [
     img: IMG("v1793719335/prd/rvln3ze1xvy5eaxdts00"),
     blurb: "The anchor finally takes the crest.",
     games: [
-      ["2026-11-04","CGY",true,"W 2-1 OT"],["2026-11-28","EDM",true,null],["2027-01-02","NYI",true,null],
+      ["2026-11-04","CGY",true,"W 2-1 OT"],["2026-11-28","EDM",true,"OTL 2-3 OT"],["2027-01-02","NYI",true,null],
       ["2027-01-03","VAN",true,null],["2027-02-13","STL",true,null],["2027-03-15","STL",true,null]]},
   { abbr: "STL", name: "St. Louis Blues", color: "#002f87", planned: 10,
     img: IMG("v1793719354/prd/obaemq9ggqgjriosqdf3"),

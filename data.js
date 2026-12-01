@@ -6,7 +6,7 @@
 //     W = win (any), L = regulation loss, OTL = overtime or shootout loss.
 // To update after a game: change null to the result string, then bump UPDATED.
 
-const UPDATED = "2026-11-30";
+const UPDATED = "2026-12-01";
 
 const IMG = id => `https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_auto/${id}.jpg`;
 
@@ -150,7 +150,7 @@ const TEAMS = [
     img: IMG("v1793719215/prd/bpwnjnlonhdsvnc7uffw"),
     blurb: "Lady Liberty and a silver skyline.",
     games: [
-      ["2026-11-05","PHI",true,"W 3-2"],["2026-11-30","CAR",true,null],["2026-12-22","NJD",true,null],
+      ["2026-11-05","PHI",true,"W 3-2"],["2026-11-30","CAR",true,"L 0-5"],["2026-12-22","NJD",true,null],
       ["2027-02-12","NYI",true,null],["2027-03-21","WSH",true,null]]},
   { abbr: "OTT", name: "Ottawa Senators", color: "#b79257", planned: 9,
     note: "Ottawa has only announced its debut so far. The other 8 dates aren't public yet.",
@@ -161,7 +161,7 @@ const TEAMS = [
     img: IMG("v1793719270/prd/h8m3kwqozghijlvosa7e"),
     blurb: "Liberty Bell gray, crack and all.",
     games: [
-      ["2026-11-03","MIN",true,"L 2-4"],["2026-11-27","VAN",true,"W 5-2"],["2026-11-30","TOR",false,null],
+      ["2026-11-03","MIN",true,"L 2-4"],["2026-11-27","VAN",true,"W 5-2"],["2026-11-30","TOR",false,"L 2-3"],
       ["2026-12-03","NYI",true,null],["2026-12-14","FLA",true,null],["2026-12-18","DET",true,null],
       ["2027-01-10","CHI",true,null],["2027-01-23","NJD",true,null],["2027-02-20","NYR",true,null],
       ["2027-02-26","NYI",false,null],["2027-03-07","STL",true,null],["2027-03-18","BOS",true,null],
@@ -208,7 +208,7 @@ const TEAMS = [
     img: IMG("v1793719403/prd/puz7sdq8sufyehg7pkzc"),
     blurb: "A cream centennial look with a remixed leaf.",
     games: [
-      ["2026-11-08","NJD",true,"L 0-4"],["2026-11-19","LAK",true,"OTL 3-4 SO"],["2026-11-30","PHI",true,null],
+      ["2026-11-08","NJD",true,"L 0-4"],["2026-11-19","LAK",true,"OTL 3-4 SO"],["2026-11-30","PHI",true,"W 3-2"],
       ["2026-12-19","TBL",true,null],["2027-02-16","CAR",true,null]]},
   { abbr: "UTA", name: "Utah Mammoth", color: "#6cace4", planned: 5,
     img: IMG("v1793719422/prd/jnfxyeaarkbfamaspsqf"),

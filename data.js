@@ -6,7 +6,7 @@
 //     W = win (any), L = regulation loss, OTL = overtime or shootout loss.
 // To update after a game: change null to the result string, then bump UPDATED.
 
-const UPDATED = "2026-12-01";
+const UPDATED = "2026-12-02";
 
 const IMG = id => `https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_auto/${id}.jpg`;
 
@@ -232,7 +232,7 @@ const TEAMS = [
     img: IMG("v1793719484/prd/i3m9tnd9grwvx5plttor"),
     blurb: "The Capitol Dome, marble and cherry blossoms.",
     games: [
-      ["2026-11-07","FLA",true,"W 4-3"],["2026-11-25","PHI",true,"W 7-3"],["2026-12-01","VAN",true,null],
+      ["2026-11-07","FLA",true,"W 4-3"],["2026-11-25","PHI",true,"W 7-3"],["2026-12-01","VAN",true,"W 3-0"],
       ["2026-12-28","EDM",true,null],["2027-01-12","VGK",true,null],["2027-01-14","CAR",true,null],
       ["2027-02-02","WPG",true,null],["2027-02-23","NYR",true,null],["2027-03-03","CAR",true,null],
       ["2027-03-15","TBL",true,null],["2027-03-23","DET",true,null]]},

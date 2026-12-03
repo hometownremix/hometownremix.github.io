@@ -6,7 +6,7 @@
 //     W = win (any), L = regulation loss, OTL = overtime or shootout loss.
 // To update after a game: change null to the result string, then bump UPDATED.
 
-const UPDATED = "2026-12-02";
+const UPDATED = "2026-12-03";
 
 const IMG = id => `https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_auto/${id}.jpg`;
 
@@ -192,7 +192,7 @@ const TEAMS = [
     blurb: "Black, inspired by the Mississippi and the Arch.",
     games: [
       ["2026-11-17","ANA",true,"W 8-6"],["2026-11-22","EDM",true,"W 5-4 SO"],["2026-11-25","NYI",false,"OTL 2-3 SO"],
-      ["2026-11-27","DAL",true,"W 5-3"],["2026-12-02","PIT",true,null],["2026-12-13","TBL",true,null],
+      ["2026-11-27","DAL",true,"W 5-3"],["2026-12-02","PIT",true,"L 2-3"],["2026-12-13","TBL",true,null],
       ["2027-01-26","CHI",true,null],["2027-01-30","VAN",true,null],["2027-02-25","VAN",true,null],
       ["2027-03-13","ANA",true,null]]},
   { abbr: "TBL", name: "Tampa Bay Lightning", color: "#1a1a1a", planned: 10,
@@ -214,7 +214,7 @@ const TEAMS = [
     img: IMG("v1793719422/prd/jnfxyeaarkbfamaspsqf"),
     blurb: "Mountain blue with a Wasatch hem.",
     games: [
-      ["2026-11-05","MTL",false,"OTL 4-5 OT"],["2026-11-12","STL",true,"OTL 0-1 SO"],["2026-12-02","WPG",true,null],
+      ["2026-11-05","MTL",false,"OTL 4-5 OT"],["2026-11-12","STL",true,"OTL 0-1 SO"],["2026-12-02","WPG",true,"W 6-5 SO"],
       ["2027-02-12","CGY",true,null],["2027-03-13","PHI",true,null]]},
   { abbr: "VAN", name: "Vancouver Canucks", color: "#00205b", planned: 6,
     img: IMG("v1793719442/prd/q97poc0d4olc6r5dhfhw"),

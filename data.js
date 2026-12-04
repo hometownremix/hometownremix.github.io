@@ -6,7 +6,7 @@
 //     W = win (any), L = regulation loss, OTL = overtime or shootout loss.
 // To update after a game: change null to the result string, then bump UPDATED.
 
-const UPDATED = "2026-12-03";
+const UPDATED = "2026-12-04";
 
 const IMG = id => `https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_auto/${id}.jpg`;
 
@@ -40,7 +40,7 @@ const TEAMS = [
     blurb: "A send-off for the Saddledome in its final season.",
     games: [
       ["2026-11-06","ANA",true,"L 3-5"],["2026-11-08","PHI",true,"W 4-3 OT"],["2026-11-11","NYR",true,"L 1-3"],
-      ["2026-12-03","BUF",true,null],["2026-12-05","WSH",true,null],["2026-12-08","NSH",true,null],
+      ["2026-12-03","BUF",true,"L 0-4"],["2026-12-05","WSH",true,null],["2026-12-08","NSH",true,null],
       ["2027-01-12","CBJ",true,null],["2027-01-14","SJS",true,null],["2027-01-16","LAK",true,null]]},
   { abbr: "CAR", name: "Carolina Hurricanes", color: "#5f6468", planned: 11,
     img: IMG("v1793718933/prd/tpmrctgdd1a12rh9pj3r"),
@@ -88,7 +88,7 @@ const TEAMS = [
     img: IMG("v1793719052/prd/ona3asz5ukhi8n2yhyeo"),
     blurb: "Black and orange with oil-industry details.",
     games: [
-      ["2026-11-05","ANA",true,"L 4-5"],["2026-12-03","WSH",true,null],["2026-12-17","DAL",true,null],
+      ["2026-11-05","ANA",true,"L 4-5"],["2026-12-03","WSH",true,"W 4-2"],["2026-12-17","DAL",true,null],
       ["2027-01-07","FLA",true,null],["2027-01-28","NJD",true,null],["2027-03-11","NSH",true,null],
       ["2027-03-18","STL",true,null]]},
   { abbr: "FLA", name: "Florida Panthers", color: "#ff6f61", planned: 10,
@@ -162,7 +162,7 @@ const TEAMS = [
     blurb: "Liberty Bell gray, crack and all.",
     games: [
       ["2026-11-03","MIN",true,"L 2-4"],["2026-11-27","VAN",true,"W 5-2"],["2026-11-30","TOR",false,"L 2-3"],
-      ["2026-12-03","NYI",true,null],["2026-12-14","FLA",true,null],["2026-12-18","DET",true,null],
+      ["2026-12-03","NYI",true,"L 2-3"],["2026-12-14","FLA",true,null],["2026-12-18","DET",true,null],
       ["2027-01-10","CHI",true,null],["2027-01-23","NJD",true,null],["2027-02-20","NYR",true,null],
       ["2027-02-26","NYI",false,null],["2027-03-07","STL",true,null],["2027-03-18","BOS",true,null],
       ["2027-03-20","NYI",false,null]]},

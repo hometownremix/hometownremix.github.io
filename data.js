@@ -6,7 +6,7 @@
 //     W = win (any), L = regulation loss, OTL = overtime or shootout loss.
 // To update after a game: change null to the result string, then bump UPDATED.
 
-const UPDATED = "2026-12-05";
+const UPDATED = "2026-12-06";
 
 const IMG = id => `https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_auto/${id}.jpg`;
 
@@ -24,7 +24,7 @@ const TEAMS = [
     blurb: "A brown varsity sweater inspired by Boston's college culture.",
     games: [
       ["2026-11-12","MTL",true,"L 2-5"],["2026-11-14","MIN",true,"L 2-6"],
-      ["2026-11-27","TOR",true,"L 1-3"],["2026-12-05","DET",true,null],["2026-12-12","NJD",true,null],
+      ["2026-11-27","TOR",true,"L 1-3"],["2026-12-05","DET",true,"W 6-3"],["2026-12-12","NJD",true,null],
       ["2026-12-22","NYI",false,null],["2027-01-06","MTL",false,null],["2027-01-09","DET",false,null],
       ["2027-01-12","CAR",true,null],["2027-01-30","TOR",true,null],["2027-02-15","ANA",true,null],
       ["2027-03-06","PIT",true,null]]},
@@ -40,14 +40,14 @@ const TEAMS = [
     blurb: "A send-off for the Saddledome in its final season.",
     games: [
       ["2026-11-06","ANA",true,"L 3-5"],["2026-11-08","PHI",true,"W 4-3 OT"],["2026-11-11","NYR",true,"L 1-3"],
-      ["2026-12-03","BUF",true,"L 0-4"],["2026-12-05","WSH",true,null],["2026-12-08","NSH",true,null],
+      ["2026-12-03","BUF",true,"L 0-4"],["2026-12-05","WSH",true,"L 3-10"],["2026-12-08","NSH",true,null],
       ["2027-01-12","CBJ",true,null],["2027-01-14","SJS",true,null],["2027-01-16","LAK",true,null]]},
   { abbr: "CAR", name: "Carolina Hurricanes", color: "#5f6468", planned: 11,
     img: IMG("v1793718933/prd/tpmrctgdd1a12rh9pj3r"),
     blurb: "Storm gray with oak leaves and the Raleigh skyline.",
     games: [
       ["2026-11-07","CHI",true,"W 9-2"],["2026-11-21","EDM",true,"W 7-4"],["2026-11-28","OTT",true,"W 3-2"],
-      ["2026-12-05","TOR",true,null],["2026-12-26","PIT",true,null],["2027-01-02","NSH",true,null],
+      ["2026-12-05","TOR",true,"W 4-3 OT"],["2026-12-26","PIT",true,null],["2027-01-02","NSH",true,null],
       ["2027-01-23","ANA",true,null],["2027-01-30","LAK",true,null],["2027-02-13","BUF",true,null],
       ["2027-02-27","TBL",true,null],["2027-03-13","NJD",true,null]]},
   { abbr: "CHI", name: "Chicago Blackhawks", color: "#2e8b3a", planned: 6,
@@ -127,7 +127,7 @@ const TEAMS = [
     blurb: "Country-stage style for Smashville.",
     games: [
       ["2026-11-07","STL",true,"W 3-1"],["2026-11-21","PIT",true,"W 4-3"],["2026-11-25","DAL",false,"W 3-1"],
-      ["2026-12-05","CBJ",true,null],["2026-12-26","DET",true,null],["2027-01-23","LAK",true,null],
+      ["2026-12-05","CBJ",true,"L 1-2"],["2026-12-26","DET",true,null],["2027-01-23","LAK",true,null],
       ["2027-02-13","ANA",true,null],["2027-02-27","LAK",true,null],["2027-03-06","MIN",true,null],
       ["2027-03-20","BOS",true,null]]},
   { abbr: "NJD", name: "New Jersey Devils", color: "#111111", planned: 10,

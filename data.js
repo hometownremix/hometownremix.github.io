@@ -6,7 +6,7 @@
 //     W = win (any), L = regulation loss, OTL = overtime or shootout loss.
 // To update after a game: change null to the result string, then bump UPDATED.
 
-const UPDATED = "2026-12-06";
+const UPDATED = "2026-12-07";
 
 const IMG = id => `https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_auto/${id}.jpg`;
 
@@ -16,7 +16,7 @@ const TEAMS = [
     blurb: "A 90s throwback in bright Orange County colors.",
     games: [
       ["2026-11-08","PIT",true,"W 5-2"],["2026-11-11","NSH",true,"L 2-4"],
-      ["2026-11-27","LAK",true,"L 3-5"],["2026-12-06","WPG",true,null],["2026-12-22","VGK",true,null],
+      ["2026-11-27","LAK",true,"L 3-5"],["2026-12-06","WPG",true,"W 4-3"],["2026-12-22","VGK",true,null],
       ["2027-01-08","DAL",true,null],["2027-01-12","NYR",true,null],["2027-02-24","SEA",true,null],
       ["2027-03-05","TBL",true,null],["2027-03-18","UTA",true,null]]},
   { abbr: "BOS", name: "Boston Bruins", color: "#5c4033", planned: 12,
@@ -170,7 +170,7 @@ const TEAMS = [
     img: IMG("v1793719291/prd/agmwerswybeair5qxwae"),
     blurb: "1960s pop art, Pittsburgh style.",
     games: [
-      ["2026-11-03","VGK",true,"L 2-3"],["2026-11-28","TOR",true,"W 3-2 OT"],["2026-12-06","SJS",true,null],
+      ["2026-11-03","VGK",true,"L 2-3"],["2026-11-28","TOR",true,"W 3-2 OT"],["2026-12-06","SJS",true,"W 3-2 OT"],
       ["2026-12-18","SEA",true,null],["2027-01-21","ANA",true,null],["2027-02-02","TBL",true,null],
       ["2027-03-09","OTT",true,null],["2027-03-25","NJD",true,null],["2027-03-30","PHI",false,null],
       ["2027-04-01","NYI",true,null]]},

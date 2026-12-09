@@ -6,7 +6,7 @@
 //     W = win (any), L = regulation loss, OTL = overtime or shootout loss.
 // To update after a game: change null to the result string, then bump UPDATED.
 
-const UPDATED = "2026-12-08";
+const UPDATED = "2026-12-09";
 
 const IMG = id => `https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_auto/${id}.jpg`;
 
@@ -40,7 +40,7 @@ const TEAMS = [
     blurb: "A send-off for the Saddledome in its final season.",
     games: [
       ["2026-11-06","ANA",true,"L 3-5"],["2026-11-08","PHI",true,"W 4-3 OT"],["2026-11-11","NYR",true,"L 1-3"],
-      ["2026-12-03","BUF",true,"L 0-4"],["2026-12-05","WSH",true,"L 3-10"],["2026-12-08","NSH",true,null],
+      ["2026-12-03","BUF",true,"L 0-4"],["2026-12-05","WSH",true,"L 3-10"],["2026-12-08","NSH",true,"W 6-5"],
       ["2027-01-12","CBJ",true,null],["2027-01-14","SJS",true,null],["2027-01-16","LAK",true,null]]},
   { abbr: "CAR", name: "Carolina Hurricanes", color: "#5f6468", planned: 11,
     img: IMG("v1793718933/prd/tpmrctgdd1a12rh9pj3r"),
@@ -119,7 +119,7 @@ const TEAMS = [
     blurb: "A white tribute to Montreal's history and architecture.",
     games: [
       ["2026-11-03","WPG",true,"OTL 4-5 OT"],["2026-11-07","TOR",false,"W 4-2"],["2026-11-12","BOS",false,"W 5-2"],
-      ["2026-11-14","COL",true,"L 1-4"],["2026-11-23","LAK",true,"L 1-2"],["2026-12-08","VGK",true,null],
+      ["2026-11-14","COL",true,"L 1-4"],["2026-11-23","LAK",true,"L 1-2"],["2026-12-08","VGK",true,"L 3-5"],
       ["2026-12-27","DAL",true,null],["2027-01-06","BOS",true,null],["2027-01-23","CGY",true,null],
       ["2027-03-28","DET",true,null]]},
   { abbr: "NSH", name: "Nashville Predators", color: "#041e42", planned: 10,
@@ -179,7 +179,7 @@ const TEAMS = [
     blurb: "Scuba blue with shark-tooth stripes.",
     games: [
       ["2026-11-02","CGY",true,"L 1-2"],["2026-11-15","NSH",true,"W 4-2"],["2026-11-21","SEA",true,"W 4-3"],
-      ["2026-12-08","SEA",true,null],["2026-12-14","VAN",true,null],["2027-01-02","TOR",true,null],
+      ["2026-12-08","SEA",true,"W 5-4 OT"],["2026-12-14","VAN",true,null],["2027-01-02","TOR",true,null],
       ["2027-02-13","DET",true,null],["2027-03-20","CAR",true,null]]},
   { abbr: "SEA", name: "Seattle Kraken", color: "#001628", planned: 6,
     img: IMG("v1793719335/prd/rvln3ze1xvy5eaxdts00"),

@@ -6,7 +6,7 @@
 //     W = win (any), L = regulation loss, OTL = overtime or shootout loss.
 // To update after a game: change null to the result string, then bump UPDATED.
 
-const UPDATED = "2026-12-09";
+const UPDATED = "2026-12-10";
 
 const IMG = id => `https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_auto/${id}.jpg`;
 
@@ -103,7 +103,7 @@ const TEAMS = [
     img: IMG("v1793719093/prd/h0kafo5pvmwchxsaknpg"),
     blurb: "Purple, palm trees and Hollywood lettering.",
     games: [
-      ["2026-11-04","SJS",true,"W 7-2"],["2026-12-09","SJS",true,null],["2026-12-30","TOR",true,null],
+      ["2026-11-04","SJS",true,"W 7-2"],["2026-12-09","SJS",true,"W 6-3"],["2026-12-30","TOR",true,null],
       ["2027-01-06","WSH",true,null],["2027-01-13","STL",true,null],["2027-03-03","TBL",true,null],
       ["2027-03-31","WPG",true,null]]},
   { abbr: "MIN", name: "Minnesota Wild", color: "#154734", planned: 10,

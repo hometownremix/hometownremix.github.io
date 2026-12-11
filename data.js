@@ -6,7 +6,7 @@
 //     W = win (any), L = regulation loss, OTL = overtime or shootout loss.
 // To update after a game: change null to the result string, then bump UPDATED.
 
-const UPDATED = "2026-12-10";
+const UPDATED = "2026-12-11";
 
 const IMG = id => `https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_auto/${id}.jpg`;
 
@@ -69,7 +69,7 @@ const TEAMS = [
     games: [
       ["2026-11-03","COL",true,"W 7-2"],["2026-11-05","DAL",true,"W 2-1 SO"],["2026-11-10","FLA",true,"L 1-4"],
       ["2026-11-12","TBL",true,"L 1-3"],["2026-11-25","NJD",true,"OTL 2-3 SO"],["2026-11-27","DET",true,"L 0-2"],
-      ["2026-12-10","MIN",true,null],["2026-12-15","CAR",true,null],["2026-12-17","SEA",true,null],
+      ["2026-12-10","MIN",true,"W 7-4"],["2026-12-15","CAR",true,null],["2026-12-17","SEA",true,null],
       ["2026-12-22","MTL",true,null],["2026-12-27","EDM",true,null],["2026-12-31","WSH",true,null]]},
   { abbr: "DAL", name: "Dallas Stars", color: "#2bd600", planned: 5,
     img: IMG("v1793719017/prd/bzyqvivwlyek2agpq8qy"),
@@ -110,7 +110,7 @@ const TEAMS = [
     img: IMG("v1793719116/prd/dw6ytifr32xcjn64iwlv"),
     blurb: "Black with a crescent moon and northern stars.",
     games: [
-      ["2026-11-17","NSH",true,"W 7-3"],["2026-11-27","COL",true,"OTL 3-4 SO"],["2026-12-10","CBJ",false,null],
+      ["2026-11-17","NSH",true,"W 7-3"],["2026-11-27","COL",true,"OTL 3-4 SO"],["2026-12-10","CBJ",false,"L 4-7"],
       ["2026-12-12","WPG",true,null],["2026-12-26","WPG",true,null],["2027-01-02","STL",true,null],
       ["2027-01-14","FLA",true,null],["2027-01-21","DET",true,null],["2027-02-23","PIT",true,null],
       ["2027-03-19","CGY",true,null]]},
@@ -241,7 +241,7 @@ const TEAMS = [
     blurb: "Northern lights across the sleeves.",
     games: [
       ["2026-11-17","OTT",true,"L 1-2"],["2026-11-21","VGK",true,"OTL 4-5 SO"],["2026-11-23","UTA",true,"W 4-2"],
-      ["2026-12-10","CHI",true,null],["2027-01-19","MIN",true,null],["2027-01-21","NYR",true,null],
+      ["2026-12-10","CHI",true,"W 5-2"],["2027-01-19","MIN",true,null],["2027-01-21","NYR",true,null],
       ["2027-03-23","SEA",true,null],["2027-03-25","COL",true,null]]},
 ];
 

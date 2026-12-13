@@ -6,7 +6,7 @@
 //     W = win (any), L = regulation loss, OTL = overtime or shootout loss.
 // To update after a game: change null to the result string, then bump UPDATED.
 
-const UPDATED = "2026-12-12";
+const UPDATED = "2026-12-13";
 
 const IMG = id => `https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_auto/${id}.jpg`;
 
@@ -24,7 +24,7 @@ const TEAMS = [
     blurb: "A brown varsity sweater inspired by Boston's college culture.",
     games: [
       ["2026-11-12","MTL",true,"L 2-5"],["2026-11-14","MIN",true,"L 2-6"],
-      ["2026-11-27","TOR",true,"L 1-3"],["2026-12-05","DET",true,"W 6-3"],["2026-12-12","NJD",true,null],
+      ["2026-11-27","TOR",true,"L 1-3"],["2026-12-05","DET",true,"W 6-3"],["2026-12-12","NJD",true,"L 3-5"],
       ["2026-12-22","NYI",false,null],["2027-01-06","MTL",false,null],["2027-01-09","DET",false,null],
       ["2027-01-12","CAR",true,null],["2027-01-30","TOR",true,null],["2027-02-15","ANA",true,null],
       ["2027-03-06","PIT",true,null]]},
@@ -61,16 +61,15 @@ const TEAMS = [
     blurb: "Mountain patterns and snowy silver accents.",
     games: [
       ["2026-11-07","DET",true,"W 4-0"],["2026-11-27","MIN",false,"W 4-3 SO"],["2026-11-28","SJS",true,"W 6-3"],
-      ["2026-12-12","WSH",true,null],["2027-01-08","SEA",true,null],["2027-02-22","VGK",true,null]]},
+      ["2026-12-12","WSH",true,"L 0-2"],["2027-01-08","SEA",true,null],["2027-02-22","VGK",true,null]]},
   { abbr: "CBJ", name: "Columbus Blue Jackets", color: "#6b6e70", planned: 13,
-    note: "1 more date not announced yet.",
     img: IMG("v1793718997/prd/ktiwb7si8fzcy19rfpou"),
     blurb: "Gray, with a cannon crest and a nod to the 5th Line.",
     games: [
       ["2026-11-03","COL",true,"W 7-2"],["2026-11-05","DAL",true,"W 2-1 SO"],["2026-11-10","FLA",true,"L 1-4"],
       ["2026-11-12","TBL",true,"L 1-3"],["2026-11-25","NJD",true,"OTL 2-3 SO"],["2026-11-27","DET",true,"L 0-2"],
       ["2026-12-10","MIN",true,"W 7-4"],["2026-12-15","CAR",true,null],["2026-12-17","SEA",true,null],
-      ["2026-12-22","MTL",true,null],["2026-12-27","EDM",true,null],["2026-12-31","WSH",true,null]]},
+      ["2026-12-19","LAK",true,null],["2026-12-22","MTL",true,null],["2026-12-27","EDM",true,null],["2026-12-31","WSH",true,null]]},
   { abbr: "DAL", name: "Dallas Stars", color: "#2bd600", planned: 5,
     img: IMG("v1793719017/prd/bzyqvivwlyek2agpq8qy"),
     blurb: "Neon green and the Dallas skyline at night.",
@@ -111,7 +110,7 @@ const TEAMS = [
     blurb: "Black with a crescent moon and northern stars.",
     games: [
       ["2026-11-17","NSH",true,"W 7-3"],["2026-11-27","COL",true,"OTL 3-4 SO"],["2026-12-10","CBJ",false,"L 4-7"],
-      ["2026-12-12","WPG",true,null],["2026-12-26","WPG",true,null],["2027-01-02","STL",true,null],
+      ["2026-12-12","WPG",true,"W 3-1"],["2026-12-26","WPG",true,null],["2027-01-02","STL",true,null],
       ["2027-01-14","FLA",true,null],["2027-01-21","DET",true,null],["2027-02-23","PIT",true,null],
       ["2027-03-19","CGY",true,null]]},
   { abbr: "MTL", name: "Montreal Canadiens", color: "#af1e2d", planned: 10,
@@ -200,7 +199,7 @@ const TEAMS = [
     img: IMG("v1793719384/prd/ygshhkub5i8dslbxhtff"),
     blurb: "Black and sky blue with a Bayshore hem.",
     games: [
-      ["2026-11-14","DET",true,"L 0-2"],["2026-12-12","PIT",true,null],["2027-01-02","BUF",true,null],
+      ["2026-11-14","DET",true,"L 0-2"],["2026-12-12","PIT",true,"OTL 1-2 SO"],["2027-01-02","BUF",true,null],
       ["2027-01-16","OTT",true,null],["2027-01-30","NYI",true,null],["2027-02-13","COL",true,null],
       ["2027-02-20","TOR",true,null],["2027-03-13","NYI",true,null],["2027-03-27","NYR",true,null],
       ["2027-04-10","BOS",true,null]]},

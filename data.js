@@ -6,7 +6,7 @@
 //     W = win (any), L = regulation loss, OTL = overtime or shootout loss.
 // To update after a game: change null to the result string, then bump UPDATED.
 
-const UPDATED = "2026-12-14";
+const UPDATED = "2026-12-15";
 
 const IMG = id => `https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_auto/${id}.jpg`;
 
@@ -161,7 +161,7 @@ const TEAMS = [
     blurb: "Liberty Bell gray, crack and all.",
     games: [
       ["2026-11-03","MIN",true,"L 2-4"],["2026-11-27","VAN",true,"W 5-2"],["2026-11-30","TOR",false,"L 2-3"],
-      ["2026-12-03","NYI",true,"L 2-3"],["2026-12-14","FLA",true,null],["2026-12-18","DET",true,null],
+      ["2026-12-03","NYI",true,"L 2-3"],["2026-12-14","FLA",true,"W 4-3 SO"],["2026-12-18","DET",true,null],
       ["2027-01-10","CHI",true,null],["2027-01-23","NJD",true,null],["2027-02-20","NYR",true,null],
       ["2027-02-26","NYI",false,null],["2027-03-07","STL",true,null],["2027-03-18","BOS",true,null],
       ["2027-03-20","NYI",false,null]]},
@@ -178,7 +178,7 @@ const TEAMS = [
     blurb: "Scuba blue with shark-tooth stripes.",
     games: [
       ["2026-11-02","CGY",true,"L 1-2"],["2026-11-15","NSH",true,"W 4-2"],["2026-11-21","SEA",true,"W 4-3"],
-      ["2026-12-08","SEA",true,"W 5-4 OT"],["2026-12-14","VAN",true,null],["2027-01-02","TOR",true,null],
+      ["2026-12-08","SEA",true,"W 5-4 OT"],["2026-12-14","VAN",true,"W 5-2"],["2027-01-02","TOR",true,null],
       ["2027-02-13","DET",true,null],["2027-03-20","CAR",true,null]]},
   { abbr: "SEA", name: "Seattle Kraken", color: "#001628", planned: 6,
     img: IMG("v1793719335/prd/rvln3ze1xvy5eaxdts00"),

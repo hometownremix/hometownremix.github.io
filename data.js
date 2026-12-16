@@ -6,7 +6,7 @@
 //     W = win (any), L = regulation loss, OTL = overtime or shootout loss.
 // To update after a game: change null to the result string, then bump UPDATED.
 
-const UPDATED = "2026-12-15";
+const UPDATED = "2026-12-16";
 
 const IMG = id => `https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_auto/${id}.jpg`;
 
@@ -68,7 +68,7 @@ const TEAMS = [
     games: [
       ["2026-11-03","COL",true,"W 7-2"],["2026-11-05","DAL",true,"W 2-1 SO"],["2026-11-10","FLA",true,"L 1-4"],
       ["2026-11-12","TBL",true,"L 1-3"],["2026-11-25","NJD",true,"OTL 2-3 SO"],["2026-11-27","DET",true,"L 0-2"],
-      ["2026-12-10","MIN",true,"W 7-4"],["2026-12-15","CAR",true,null],["2026-12-17","SEA",true,null],
+      ["2026-12-10","MIN",true,"W 7-4"],["2026-12-15","CAR",true,"L 2-8"],["2026-12-17","SEA",true,null],
       ["2026-12-19","LAK",true,null],["2026-12-22","MTL",true,null],["2026-12-27","EDM",true,null],["2026-12-31","WSH",true,null]]},
   { abbr: "DAL", name: "Dallas Stars", color: "#2bd600", planned: 5,
     img: IMG("v1793719017/prd/bzyqvivwlyek2agpq8qy"),
@@ -134,7 +134,7 @@ const TEAMS = [
     blurb: "Black and red with a standalone NJ crest.",
     games: [
       ["2026-11-18","MTL",true,"L 2-3"],["2026-11-27","CGY",true,"W 5-3"],["2026-11-28","WPG",true,"W 2-1"],
-      ["2026-12-15","NYR",true,null],["2026-12-17","TOR",true,null],["2027-01-16","NYI",true,null],
+      ["2026-12-15","NYR",true,"L 2-3"],["2026-12-17","TOR",true,null],["2027-01-16","NYI",true,null],
       ["2027-01-19","DAL",true,null],["2027-02-23","CAR",true,null],["2027-03-23","PHI",true,null],
       ["2027-03-29","CAR",true,null]]},
   { abbr: "NYI", name: "New York Islanders", color: "#00539b", planned: 11,
